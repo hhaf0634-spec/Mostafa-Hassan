@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mostafa Hassan Cosmetics — مستحضرات تجميل، مكياج وعناية متكاملة</title>
+  <meta name="description" content="الموقع الرسمي لمتجر Mostafa Hassan Cosmetics بقلين كفر الشيخ: مكياج، عناية بالبشرة والشعر، عطور، وأدوات تجميل بأسعار في متناول الجميع.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Announcement Strip -->
+  <div class="announcement-bar">
+    عروض Mostafa Hassan Cosmetics — شحن مجاني فوق 600 ج.م أو استلام فوري من فرع قلين (هاتف وواتساب: <strong dir="ltr">01288883903</strong>)
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Mostafa Hassan Cosmetics لمستحضرات التجميل">
+        <img src="assets/logo.jpg" alt="Mostafa Hassan Cosmetics" class="brand-logo-img">
+        <span class="brand-text">
+          <span class="brand-name" dir="ltr">Mostafa Hassan</span>
+          <span class="brand-sub">Cosmetics — قلين، كفر الشيخ</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#catalog">المتجر الكامل</a>
+        <a href="#gallery">معرض الصور (84)</a>
+        <a href="#studio">استوديو الألوان والعطور</a>
+        <a href="#routine">مستشار الروتين</a>
+        <a href="#ingredients">المكونات النقية</a>
+        <a href="#journal">مجلة الجمال</a>
+        <a href="#about">عن Mostafa Hassan</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="بحث في المنتجات">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <span class="hide-sm">بحث</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="قائمة المفضلة">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 20.5s-7.5-4.7-9.5-9A5.4 5.4 0 0 1 12 6.4a5.4 5.4 0 0 1 9.5 5.1c-2 4.3-9.5 9-9.5 9z"></path>
+          </svg>
+          <span class="count-pill is-empty" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="حقيبة التسوق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span>الحقيبة</span>
+          <span class="count-pill is-empty" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="فتح القائمة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>تشكيلة متكاملة من مستحضرات التجميل والعناية بأسعار تناسب الجميع</h1>
+          <p class="hero-lead">
+            في <span class="latin-code" dir="ltr">Mostafa Hassan Cosmetics</span> بقلين — كفر الشيخ، نوفر لكِ كل ما تحتاجينه من المكياج (أساس، عيون، شفاه، كونتور)، العناية بالبشرة والشعر، العطور، وأدوات المكياج بمنتجات طبيعية وجودة مضمونة.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">تصفحي المتجر والعروض</a>
+            <a href="https://www.facebook.com/Mostafa.Hassan.Cosmetics" target="_blank" rel="noopener noreferrer" class="btn btn-outline">صفحة فيسبوك الرسمية</a>
+          </div>
+          <div class="hero-assurances">
+            <span class="assurance-item">شارع جمال عبد الناصر — قلين</span>
+            <span class="assurance-item">هاتف وواتساب: <span dir="ltr">01288883903</span></span>
+            <span class="assurance-item">يوميّاً حتى 11:30 مساءً</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero-atelier.jpg" alt="مجموعة Mostafa Hassan لمستحضرات التجميل والعناية بالبشرة" id="heroImage">
+          </div>
+          <div class="hero-spotlight" aria-live="polite">
+            <div class="spotlight-meta">
+              <span class="spotlight-label" id="spotlightCategory">الأكثر طلباً</span>
+              <button type="button" class="spotlight-title" id="spotlightTitle">سيروم إشراقة الزهور والهيالورونيك</button>
+              <span class="spotlight-price" id="spotlightPrice">240 ج.م</span>
+            </div>
+            <div class="spotlight-controls">
+              <button type="button" class="btn btn-dark btn-sm" id="spotlightQuickAdd">أضيفي للحقيبة</button>
+              <div id="spotlightDots" style="display:flex;gap:6px;margin-inline-start:6px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comprehensive Catalog Section -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>المتجر الكامل</h2>
+            <p class="section-desc">
+              اختاري بين أقسام البشرة، المكياج، العطور، الشعر، ومجموعات الهدايا، أو صفّي المنتجات حسب احتياج بشرتكِ.
+            </p>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="أقسام مستحضرات التجميل">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="filter-controls">
+            <div class="filter-group">
+              <label for="catalogSearchInput" class="sr-only">ابحثي في أكثر من 1,000 منتج</label>
+              <input type="search" id="catalogSearchInput" class="select-input" placeholder="ابحثي بين +1,000 منتج..." style="min-width:210px;">
+
+              <label for="skinFilter" class="sr-only">تصفية حسب نوع البشرة أو الشعر</label>
+              <select id="skinFilter" class="select-input">
+                <option value="all">جميع أنواع البشرة والشعر</option>
+                <option value="dry">البشرة الجافة والحساسة</option>
+                <option value="oily">البشرة الدهنية والمختلطة</option>
+                <option value="all-skin">مناسب لجميع أنواع البشرة</option>
+                <option value="hair">الشعر التالف والجاف</option>
+              </select>
+
+              <label for="sortSelect" class="sr-only">ترتيب المنتجات</label>
+              <select id="sortSelect" class="select-input">
+                <option value="featured">المختارات المميزة</option>
+                <option value="bestseller">الأكثر مبيعاً</option>
+                <option value="price-asc">السعر: من الأقل للأعلى</option>
+                <option value="price-desc">السعر: من الأعلى للأقل</option>
+                <option value="rating">الأعلى تقييماً</option>
+              </select>
+
+              <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn" style="display:none;">
+                إلغاء التصفية
+              </button>
+            </div>
+
+            <div class="results-count" id="resultsCount">عرض 24 من أصل 1,080 منتجاً</div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="catalogPagination" style="margin-top:2.25rem;display:flex;flex-direction:column;align-items:center;gap:0.85rem;"></div>
+      </div>
+    </section>
+
+    <!-- Real Store Video Reel & Photo Gallery -->
+    <section class="section section-quartz" id="gallery">
+      <div class="container">
+        <div class="reel-showcase">
+          <div class="reel-copy">
+            <h2>جولة من داخل <span class="latin-code" dir="ltr">Mostafa Hassan Cosmetics</span></h2>
+            <p class="section-desc">
+              شاهدي أحدث ريل من صفحتنا الرسمية على فيسبوك وتعرفي على التشكيلة الكاملة من المكياج والعناية بالبشرة والشعر والعطور داخل فرع قلين.
+            </p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.5rem;">
+              <a href="https://www.facebook.com/reel/933595278537337" target="_blank" rel="noopener noreferrer" class="btn btn-primary">مشاهدة الفيديو على فيسبوك</a>
+              <a href="https://wa.me/201288883903" target="_blank" rel="noopener noreferrer" class="btn btn-outline">تواصلي عبر واتساب</a>
+            </div>
+          </div>
+
+          <div class="reel-frame-wrap">
+            <iframe
+              class="reel-iframe"
+              src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F933595278537337%2F&show_text=false&width=267&t=0"
+              title="فيديو ريل Mostafa Hassan Cosmetics على فيسبوك"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top:3rem;">
+          <div>
+            <h2>معرض صور المنتجات الحقيقية من المحل</h2>
+            <p class="section-desc">
+              84 صورة حقيقية لأحدث المنتجات والعروض المتوفرة حالياً في فروعنا بقلين — اضغطي على أي صورة للتكبير أو للطلب المباشر عبر واتساب.
+            </p>
+          </div>
+          <div class="results-count" id="galleryCount">عرض 16 من أصل 84 صورة</div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="galleryControls" style="margin-top:2rem;display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;"></div>
+      </div>
+    </section>
+
+    <!-- Dramatic Dark Band: Interactive Lip Shade & Oud Fragrance Studio -->
+    <section class="studio-band" id="studio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>استوديو الألوان والعطور</h2>
+            <p class="section-desc">
+              جرّبي درجات أحمر الشفاه المخملي الطبيعي على الطبيعة، واستكشفي هرم النفحات العطرية لعطر العود الملكي قبل الاختيار.
+            </p>
+          </div>
+        </div>
+
+        <div class="studio-grid">
+          <!-- Lipstick Shade Studio -->
+          <div class="studio-panel">
+            <div>
+              <h3>مختبر درجات أحمر الشفاه</h3>
+              <p class="section-desc" style="margin-top:0.35rem;font-size:0.92rem;">
+                تركيبة غنية بزبدة الشيا وفيتامين E، تمنحكِ لوناً مشبعاً بلمسة واحدة دون جفاف.
+              </p>
+            </div>
+
+            <div class="lipstick-stage">
+              <div class="lipstick-visual">
+                <svg class="lipstick-svg" viewBox="0 0 120 220" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="brassCaseGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#8C6D36"/>
+                      <stop offset="35%" stop-color="#DFC48D"/>
+                      <stop offset="70%" stop-color="#B08D4E"/>
+                      <stop offset="100%" stop-color="#6F5426"/>
+                    </linearGradient>
+                    <linearGradient id="plumBaseGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#140C0F"/>
+                      <stop offset="45%" stop-color="#332027"/>
+                      <stop offset="100%" stop-color="#0F080A"/>
+                    </linearGradient>
+                    <linearGradient id="bulletHighlight" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="rgba(255,255,255,0.08)"/>
+                      <stop offset="32%" stop-color="rgba(255,255,255,0.34)"/>
+                      <stop offset="100%" stop-color="rgba(0,0,0,0.28)"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Bullet -->
+                  <path id="studioBulletShape" d="M43 92 L43 32 C43 16 77 10 77 28 L77 92 Z" fill="#8E2440"/>
+                  <path d="M43 92 L43 32 C43 16 77 10 77 28 L77 92 Z" fill="url(#bulletHighlight)"/>
+                  <!-- Collar -->
+                  <rect x="37" y="92" width="46" height="44" rx="2" fill="url(#brassCaseGrad)"/>
+                  <rect x="35" y="132" width="50" height="8" rx="1" fill="#E7C892"/>
+                  <!-- Velvet Base -->
+                  <rect x="35" y="140" width="50" height="72" rx="4" fill="url(#plumBaseGrad)"/>
+                  <path d="M60 164 C52 172 52 182 60 188 C68 182 68 172 60 164 Z" fill="none" stroke="#E7C892" stroke-width="1.3"/>
+                  <line x1="60" y1="168" x2="60" y2="188" stroke="#E7C892" stroke-width="1"/>
+                </svg>
+                <div class="shade-swatch-bar" id="studioSwatchBar" style="background-color:#8E2440;"></div>
+              </div>
+
+              <div class="shade-details">
+                <span class="shade-code latin-code" id="studioShadeCode">N-01</span>
+                <h3 id="studioShadeName">عنابي مخملي</h3>
+                <p class="shade-meta" id="studioShadeNote">درجة عميقة دافئة تناسب البشرة القمحية والسمراء، مثالية للمساء.</p>
+                <div class="finish-toggle" role="group" aria-label="اختيار اللمسة النهائية">
+                  <button type="button" class="finish-btn is-active" data-finish="matte">مخملي مطفي</button>
+                  <button type="button" class="finish-btn" data-finish="satin">حريري لامع</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-swatches" id="studioSwatches">
+              <!-- Populated by JS -->
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+              <div>
+                <span style="font-size:1.15rem;font-weight:700;">165 ج.م</span>
+                <span style="font-size:0.84rem;color:rgba(251,249,250,0.65);margin-inline-start:8px;">3.8 جم</span>
+              </div>
+              <button type="button" class="btn btn-light" id="studioAddShadeBtn">أضيفي الدرجة المختارة للحقيبة</button>
+            </div>
+          </div>
+
+          <!-- Oud & Rose Fragrance Pyramid -->
+          <div class="studio-panel">
+            <div class="pyramid-header">
+              <div class="pyramid-thumb" style="background:#2A1C21;display:grid;place-items:center;padding:8px;" aria-hidden="true">
+                <svg viewBox="0 0 100 120" width="76" height="94">
+                  <defs>
+                    <linearGradient id="oudCap" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#8C6D36"/>
+                      <stop offset="50%" stop-color="#E7C892"/>
+                      <stop offset="100%" stop-color="#6F5426"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="34" y="14" width="32" height="22" rx="3" fill="url(#oudCap)"/>
+                  <rect x="41" y="36" width="18" height="8" fill="#DFC48D"/>
+                  <rect x="18" y="44" width="64" height="68" rx="7" fill="rgba(255,255,255,0.12)" stroke="#DFC48D" stroke-width="1.2"/>
+                  <rect x="24" y="54" width="52" height="52" rx="4" fill="#A67B38" opacity="0.65"/>
+                  <rect x="32" y="66" width="36" height="28" rx="2" fill="#1E1317"/>
+                  <text x="50" y="84" text-anchor="middle" fill="#E7C892" font-size="9.5" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" letter-spacing="1">OUD</text>
+                </svg>
+              </div>
+              <div>
+                <h3>عطر عود وجوري — خلاصة مركزة</h3>
+                <p class="section-desc" style="margin-top:0.35rem;font-size:0.9rem;">
+                  اضغطي على كل طبقة لاستكشاف تدرّج النفحات العطرية وثباتها على البشرة حتى 14 ساعة.
+                </p>
+              </div>
+            </div>
+
+            <div class="pyramid-layers" id="fragrancePyramid">
+              <button type="button" class="pyramid-layer is-active" data-layer="top">
+                <div class="pyramid-layer-top">
+                  <span>النفحات العليا — الافتتاحية (أول 30 دقيقة)</span>
+                  <span>انتعاش حار</span>
+                </div>
+                <p class="pyramid-layer-notes">برغموت كالابريا، هيل أخضر، فلفل وردي ناعم</p>
+              </button>
+
+              <button type="button" class="pyramid-layer" data-layer="heart">
+                <div class="pyramid-layer-top">
+                  <span>قلب العطر — الجوهر (من الساعة 1 إلى 5)</span>
+                  <span>زهور شرقية</span>
+                </div>
+                <p class="pyramid-layer-notes">ورد الجوري الطائفي، بتلات الياسمين المصري، خيوط الزعفران</p>
+              </button>
+
+              <button type="button" class="pyramid-layer" data-layer="base">
+                <div class="pyramid-layer-top">
+                  <span>قاعدة العطر — الثبات (حتى 14 ساعة)</span>
+                  <span>دفء مخملي</span>
+                </div>
+                <p class="pyramid-layer-notes">عود كمبودي معتّق، عنبر أبيض، خشب الصندل، مسك ناعم</p>
+              </button>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+              <div>
+                <span style="font-size:1.15rem;font-weight:700;">520 ج.م</span>
+                <span style="font-size:0.84rem;color:rgba(251,249,250,0.65);margin-inline-start:8px;">100 مل — أو دو بارفان</span>
+              </div>
+              <button type="button" class="btn btn-light" id="studioAddPerfumeBtn">أضيفي العطر للحقيبة</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart 3-Step Routine Builder -->
+    <section class="section section-quartz" id="routine">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>مستشار الروتين الذكي</h2>
+            <p class="section-desc">
+              أجيبي عن ثلاث خطوات بسيطة ليقترح عليكِ مختبر <span class="latin-code" dir="ltr">Mostafa Hassan</span> روتيناً متكاملاً بترتيب الاستخدام الصحيح مع خصم 15% على المجموعة الكاملة.
+            </p>
+          </div>
+        </div>
+
+        <div class="routine-layout">
+          <div class="routine-steps">
+            <div class="routine-step">
+              <div class="step-heading">
+                <span class="step-num">1</span>
+                <h3>ما هو نوع بشرتكِ؟</h3>
+              </div>
+              <div class="option-chips" data-routine-group="skin">
+                <button type="button" class="option-chip is-selected" data-value="dry">بشرة جافة أو مشدودة</button>
+                <button type="button" class="option-chip" data-value="oily">بشرة دهنية أو مختلطة</button>
+                <button type="button" class="option-chip" data-value="sensitive">بشرة حساسة سريعة الاحمرار</button>
+              </div>
+            </div>
+
+            <div class="routine-step">
+              <div class="step-heading">
+                <span class="step-num">2</span>
+                <h3>ما النتيجة التي تبحثين عنها؟</h3>
+              </div>
+              <div class="option-chips" data-routine-group="goal">
+                <button type="button" class="option-chip is-selected" data-value="glow">إشراقة وتوحيد لون البشرة</button>
+                <button type="button" class="option-chip" data-value="hydrate">ترطيب عميق وامتلاء</button>
+                <button type="button" class="option-chip" data-value="firm">مقاومة الخطوط وتجديد ليلي</button>
+              </div>
+            </div>
+
+            <div class="routine-step">
+              <div class="step-heading">
+                <span class="step-num">3</span>
+                <h3>تفضيلكِ في اللمسة اليومية</h3>
+              </div>
+              <div class="option-chips" data-routine-group="ritual">
+                <button type="button" class="option-chip is-selected" data-value="morning">روتين صباحي خفيف سريع الامتصاص</button>
+                <button type="button" class="option-chip" data-value="night">ترميم ليلي مكثف</button>
+                <button type="button" class="option-chip" data-value="makeup">تهيئة البشرة قبل المكياج</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="routine-result" id="routineResult" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients & Purity Ledger -->
+    <section class="section" id="ingredients">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>سجل المكونات والتركيزات</h2>
+            <p class="section-desc">
+              نلتزم بالإفصاح الكامل عن مصدر كل مادة فعالة ونسبتها داخل تركيبات <span class="latin-code" dir="ltr">Mostafa Hassan</span>.
+            </p>
+          </div>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-row">
+            <div class="ledger-top">
+              <h3>حمض الهيالورونيك ثلاثي الأوزان</h3>
+              <span class="ledger-conc">تركيز 2% نقي</span>
+            </div>
+            <p class="product-desc">
+              جزيئات صغيرة ومتوسطة وكبيرة تعمل معاً لحبس الرطوبة داخل طبقات البشرة ومنع الجفاف السطحي طوال اليوم.
+            </p>
+            <button type="button" class="ledger-link" data-ingredient-filter="هيالورونيك">استعراض المنتجات المحتوية عليه</button>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-top">
+              <h3>فيتامين C المستقر + النياسيناميد</h3>
+              <span class="ledger-conc">10% + 5%</span>
+            </div>
+            <p class="product-desc">
+              يخفف البقع الداكنة وآثار الشمس ويمنح البشرة إشراقة متجانسة دون التهيج الذي تسببه الأحماض القاسية.
+            </p>
+            <button type="button" class="ledger-link" data-ingredient-filter="فيتامين">استعراض المنتجات المحتوية عليه</button>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-top">
+              <h3>زيت الأرغان المغربي البكر</h3>
+              <span class="ledger-conc">عصر بارد 100%</span>
+            </div>
+            <p class="product-desc">
+              غني بالأحماض الدهنية وفيتامين E لترميم ألياف الشعر التالفة وتغذية الشفاه والبشرة الجافة دون ثقل.
+            </p>
+            <button type="button" class="ledger-link" data-ingredient-filter="أرغان">استعراض المنتجات المحتوية عليه</button>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-top">
+              <h3>تقطير ورد الجوري وزيت الجوجوبا</h3>
+              <span class="ledger-conc">مستخلص نباتي</span>
+            </div>
+            <p class="product-desc">
+              يهدئ البشرة الحساسة ويعيد توازن الحاجز الطبيعي مع عبير هادئ خالٍ من العطور الصناعية المهيجة.
+            </p>
+            <button type="button" class="ledger-link" data-ingredient-filter="ورد">استعراض المنتجات المحتوية عليه</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beauty Journal -->
+    <section class="section section-quartz" id="journal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>مجلة الجمال والعناية</h2>
+            <p class="section-desc">
+              أدلة عملية قصيرة من خبراء التجميل في <span class="latin-code" dir="ltr">Mostafa Hassan</span> لتطبيق المنتجات بالطريقة الصحيحة.
+            </p>
+          </div>
+        </div>
+
+        <div class="journal-grid" id="journalGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Customer Reviews -->
+    <section class="section" id="about">
+      <div class="container story-grid">
+        <div>
+          <div style="margin-bottom:1.5rem;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--hairline);aspect-ratio:16/9;background:#FFFFFF;">
+            <img src="assets/about-cover.jpg" alt="Mostafa Hassan Cosmetics — مستحضرات التجميل والعناية بالبشرة" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <h2><span class="latin-code" dir="ltr">Mostafa Hassan Cosmetics</span> — قلين، كفر الشيخ</h2>
+          <p class="hero-lead" style="margin-top:1rem;">
+            وجهتكِ المتكاملة لمستحضرات التجميل، المكياج بمختلف أنواعه، منتجات العناية بالبشرة والشعر، والعطور، مع عروض مستمرة وأسعار تناسب جميع الميزانيات.
+          </p>
+          <div style="margin-top:1.1rem;padding:1rem 1.25rem;border:1px solid var(--hairline);border-radius:var(--radius-sm);background:var(--surface-card);display:flex;flex-direction:column;gap:0.45rem;font-size:0.92rem;">
+            <div><strong>العنوان:</strong> شارع جمال عبد الناصر، بجوار المحكمة، منطقة المحطة — قلين، كفر الشيخ</div>
+            <div><strong>الهاتف والواتساب:</strong> <a href="tel:01288883903" dir="ltr" style="color:var(--accent-carmine);font-weight:600;">01288883903</a> — <a href="tel:01010433727" dir="ltr" style="color:var(--accent-carmine);font-weight:600;">01010433727</a> — <a href="tel:0473409666" dir="ltr" style="color:var(--accent-carmine);font-weight:600;">047-3409666</a></div>
+            <div><strong>ساعات العمل:</strong> السبت إلى الخميس (9:00 صباحاً — 11:30 مساءً) • الجمعة (1:45 ظهراً — 11:30 مساءً)</div>
+          </div>
+          <div style="margin-top:1.5rem;display:flex;gap:0.85rem;flex-wrap:wrap;">
+            <a href="https://www.facebook.com/Mostafa.Hassan.Cosmetics" target="_blank" rel="noopener noreferrer" class="btn btn-dark">زيارة صفحتنا على فيسبوك</a>
+            <a href="https://wa.me/201288883903" target="_blank" rel="noopener noreferrer" class="btn btn-outline">تواصلي معنا عبر واتساب</a>
+            <button type="button" class="btn btn-outline" id="openReviewModalBtn">أضيفي تجربتكِ</button>
+          </div>
+        </div>
+
+        <div class="reviews-stack" id="reviewsStack">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:0.9rem;">
+            <img src="assets/logo.jpg" alt="Mostafa Hassan Cosmetics" class="footer-logo-img">
+            <div>
+              <div class="brand-name" dir="ltr" style="color:#FFFFFF;font-size:1.55rem;display:inline-block;">Mostafa Hassan</div>
+              <div style="font-size:0.8rem;color:#E7C892;">Cosmetics</div>
+            </div>
+          </div>
+          <p style="margin-top:0.85rem;color:rgba(251,249,250,0.72);font-size:0.9rem;">
+            منصة متكاملة لمستحضرات التجميل، العناية بالبشرة والشعر، والعطور الفاخرة. نصمم تركيبات تحترم بشرتكِ ووقتكِ.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">الأقسام</div>
+          <ul class="footer-links">
+            <li><a href="#catalog" data-footer-cat="skincare">العناية بالبشرة</a></li>
+            <li><a href="#catalog" data-footer-cat="makeup">المكياج</a></li>
+            <li><a href="#catalog" data-footer-cat="fragrance">العطور والعود</a></li>
+            <li><a href="#catalog" data-footer-cat="haircare">العناية بالشعر</a></li>
+            <li><a href="#catalog" data-footer-cat="sets">مجموعات الهدايا والأدوات</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">التواصل والفروع</div>
+          <ul class="footer-links">
+            <li>العنوان: شارع جمال عبد الناصر، بجوار المحكمة، منطقة المحطة — قلين، كفر الشيخ</li>
+            <li>الهاتف / واتساب: <a href="tel:01288883903" dir="ltr">01288883903</a> — <a href="tel:01010433727" dir="ltr">01010433727</a> — <a href="tel:0473409666" dir="ltr">047-3409666</a></li>
+            <li>السبت – الخميس: 9:00 ص — 11:30 م</li>
+            <li>الجمعة: 1:45 م — 11:30 م</li>
+            <li><a href="https://www.facebook.com/Mostafa.Hassan.Cosmetics" target="_blank" rel="noopener noreferrer">صفحة فيسبوك: Mostafa.Hassan.Cosmetics</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">النشرة البريدية</div>
+          <p style="font-size:0.88rem;color:rgba(251,249,250,0.72);">
+            احصلي على إشعار مبكر عند توفر الإصدارات المحدودة والعروض الموسمية.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">البريد الإلكتروني</label>
+            <input type="email" id="newsletterEmail" placeholder="بريدكِ الإلكتروني" required>
+            <button type="submit" class="btn btn-light btn-sm">اشتراك</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>جميع الحقوق محفوظة لعلامة <span class="latin-code" dir="ltr">Mostafa Hassan</span> لمستحضرات التجميل © 2026</span>
+        <span>قلين — كفر الشيخ — شحن لجميع محافظات مصر</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="cartDrawerTitle">حقيبة التسوق</h3>
+      <button type="button" class="close-btn" data-close-drawer aria-label="إغلاق الحقيبة">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartBody">
+      <!-- Populated by JS -->
+    </div>
+
+    <div class="drawer-foot" id="cartFoot">
+      <!-- Populated by JS -->
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-labelledby="wishlistDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="wishlistDrawerTitle">قائمة المفضلة</h3>
+      <button type="button" class="close-btn" data-close-drawer aria-label="إغلاق المفضلة">✕</button>
+    </div>
+    <div class="drawer-body" id="wishlistBody">
+      <!-- Populated by JS -->
+    </div>
+  </aside>
+
+  <!-- Universal Modal (Quick View, Search, Checkout, Article, Review) -->
+  <div class="modal" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-card">
+      <button type="button" class="close-btn modal-close" id="closeModalBtn" aria-label="إغلاق النافذة">✕</button>
+      <div id="modalContent">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
